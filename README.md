@@ -1,135 +1,134 @@
-
-<div align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=4000&pause=1000&color=FF00F6&center=true&vCenter=true&width=540&lines=%F0%9F%9A%80+Bem-vindo+ao+meu+perfil!+%F0%9F%8E%89;%F0%9F%92%BB%7C+Entusiasta+de+Dados;%F0%9F%92%BB%7C+Programador+em+Java" alt="Typing SVG"> </a> </div>
-
-
-# 🌟 Sobre mim
-
-<img align="right" width="300" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2ZzYnluZmR6OXVlZmowbW1mbzRiMGhyODExczA3ejZyc3owazdpMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/a692I53FP9XtvM4YCc/giphy.gif">
-
-Olá! Meu nome é **Nicolas Pinheiro** e atuo na área de **Tecnologia e Dados**, com foco em:
-
-- 🔁 **Automação de processos**
-- 📊 **Análise e visualização de dados**
-- 🧱 **Desenvolvimento de soluções orientadas a dados**
-
-Estou em constante evolução em **Data Analytics, Automação de Processos e Engenharia de Dados**, buscando sempre transformar dados em **insights acionáveis** e **ganhos reais de eficiência**.
-
-- 🎓 **Análise e Desenvolvimento de Sistemas — UNISA**
-- 💼 Experiência prática com **Python, SQL, Power BI e automações de processos**
-- 📊 Interesse especial em **Data Analytics, Business Intelligence e Data Engineering**
-
-
-
-## 🚀 Tech Stack
-
-### 👨‍💻 Linguagens de Programação
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,html,css" />
-</p>
-
-- **Python**: automação, ETL, análise de dados, APIs  
-- **Java**: fundamentos de POO e lógica  
-- **HTML & CSS**: construção de interfaces simples e dashboards web
-
----
-
-### 🗄️ Bancos de Dados & SQL
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-- **SQL (MySQL, SQL padrão)**  
-- **Modelagem de dados**  
-- **Snowflake** (conceitos e uso em ambiente de dados em nuvem)
-
----
-
-### 📊 Data Analytics & BI
-
-- **Power BI**: modelagem, DAX, dashboards interativos  
-- **Pandas | NumPy**: tratamento e manipulação de dados  
-- **Matplotlib | Seaborn**: visualização e análise exploratória  
-- **Excel Avançado**: fórmulas, dashboards, automações com VBA
-
----
-
-### ⚙️ Automação & ETL
-
-- **Python**: scripts de automação e pipelines de dados  
-- **VBA**: automação de rotinas em Excel  
-- **Power Automate**: fluxos de trabalho automatizados  
-- **Selenium**: automação de navegação web  
-- **APIs & Web Scraping**: coleta e integração de dados
-
----
-
-### ☁️ Cloud & Data Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws" />
-</p>
-
-- **Fundamentos de AWS**  
-- Conceitos de serviços para **armazenamento, computação e dados**
-
----
-
-### 🛠️ Ferramentas de Desenvolvimento
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-- **Git & GitHub**: versionamento, branches, PRs  
-- **VS Code**: ambiente principal de desenvolvimento
-
----
-
-### 📚 Frameworks & Data Apps
-
-- **Streamlit**: criação de aplicações de dados interativas  
-- **REST APIs**: consumo e integração de dados  
-- **Data Apps**: protótipos de soluções data-driven para negócio
-
----
-
-## 🎯 Metas Profissionais
-
-- ✔ Certificação em **Python**
-- ✔ **Power BI Avançado**
-- ✔ Fundamentos de **AWS**
-- 🔄 **SQL Avançado** (otimização, queries complexas, modelagem)
-- 🔄 Construir projetos completos de **Data Analytics** (do raw data ao dashboard)
-- 🔄 Aprimorar conhecimentos em **Data Engineering** (pipelines, orquestração, dados em nuvem)
-
----
-
-## 📂 O que você vai encontrar por aqui
-
-- 📁 Projetos de **Data Analytics** com **Python + Power BI**
-- 🤖 Scripts de **automação de processos** com Python, VBA e Power Automate
-- 📊 Dashboards para **análise de negócio e indicadores**
-- ☁️ Experimentos com **cloud e pipelines de dados**
-
----
-
-## 📞 Conecte-se comigo
-
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Nicolas.pinheiro7@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolaspinheirodasilva)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com)
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Ol%C3%A1%2C+eu+sou+Nicolas+Pinheiro+%F0%9F%91%8B;Engenheiro+de+Dados+%7C+Lakehouse+%26+Data+Warehouse;Databricks+%E2%80%A2+Snowflake+%E2%80%A2+PySpark+%E2%80%A2+SQL+%E2%80%A2+AWS;Pipelines+ETL%2FELT%2C+Medallion+%26+Automa%C3%A7%C3%A3o+End-to-End" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <strong>Engenheiro de Dados</strong> focado em arquiteturas <strong>Lakehouse (Databricks)</strong>, <strong>Cloud Data Warehouses</strong> e pipelines <strong>ETL/ELT</strong> escaláveis, governados e orientados a negócio.
+  </p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/nicolaspinheirodasilva" target="_blank">
+      <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:Nicolas.pinheiro7@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+  </p>
 
 </div>
 
 ---
 
-## 🐍 Contribuições
+## 👨‍💻 Sobre mim
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nicolaspsilva6/nicolaspsilva6/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/nicolaspsilva6/nicolaspsilva6/output/github-contribution-grid-snake.svg" />
-</picture>
+<img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/250967443-f5384ba2-bf78-4be4-94be-4559c1827245.gif" alt="Data Engineering Animation" />
+
+Sou **Nicolas Pinheiro**, **Engenheiro de Dados** atuando no desenho, desenvolvimento e sustentação de fluxos ponta a ponta — da **ingestão automatizada** em fontes operacionais até a entrega de **Data Warehouses** e camadas analíticas prontas para consumo em escala.
+
+Trabalho aplicando práticas modernas de engenharia de dados sobre **Databricks (Lakehouse / Delta Lake)**, **Cloud Data Warehouses (Snowflake)**, **PySpark**, **Python**, **SQL** e **AWS**, com foco em **confiabilidade, governança, performance e redução de esforço manual**.
+
+- 🏗️ **Especialidade:** Arquitetura Lakehouse, Data Warehousing, Pipelines ETL/ELT e Automação de Dados
+- ⚙️ **Ecossistema Principal:** Databricks, PySpark, Delta Lake, Snowflake, Python, SQL e AWS
+- 🛡️ **Boas Práticas:** Arquitetura Medallion (*Bronze → Silver → Gold*), Idempotência, *Data Quality* e Modelagem Dimensional
+- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas — **UNISA**
+
+<br clear="right"/>
+
+---
+
+## 🧱 Pilares de Engenharia de Dados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔥 Lakehouse & Processamento Distribuído</h3>
+      <p>
+        Construção de pipelines em <strong>Databricks</strong> com <strong>PySpark</strong> e <strong>Delta Lake</strong>, estruturando dados na <strong>Arquitetura Medallion (Bronze, Silver e Gold)</strong> com transações <strong>ACID</strong>, operações <code>MERGE</code> (upsert), <em>Schema Enforcement/Evolution</em> e otimização de leitura (particionamento e compactação).
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ Data Warehouse & Modelagem Dimensional</h3>
+      <p>
+        Estruturação de <strong>Data Warehouses</strong> em nuvem (<strong>Snowflake</strong> e bancos relacionais) utilizando <strong>Modelagem Dimensional (Star Schema / Kimball)</strong>, tabelas Fato e Dimensão, controle histórico (<em>SCD — Slowly Changing Dimensions</em>) e tuning de queries SQL analíticas.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔄 Ingestão, ETL/ELT & Automação</h3>
+      <p>
+        Integração com <strong>APIs REST, ERPs, bancos relacionais e Web Scraping</strong> via <strong>Python, Selenium e Power Automate</strong>, projetando rotinas com cargas incrementais, <strong>idempotência</strong>, tratamento de exceções, logging estruturado e orquestração automatizada de jobs.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Data Quality, Governança & Data Serving</h3>
+      <p>
+        Validação de integridade, deduplicação e padronização entre camadas, entregando <strong>Data Marts</strong> e camadas semânticas confiáveis para consumo em <strong>Power BI (DAX & Modelagem Estrela)</strong>, <strong>Streamlit</strong> e análises estratégicas de negócio.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📐 Arquitetura de Referência (Lakehouse & Data Warehouse)
+
+```mermaid
+flowchart LR
+    A["Fontes (APIs, ERPs, Bancos, Web)"] --> B["Ingestão (Python, ETL/ELT, Incremental)"]
+    B --> C["Bronze — Raw (Delta Lake / Staging)"]
+    C --> D["Silver — Curated (Databricks, PySpark, Data Quality)"]
+    D --> E["Gold — DW & Data Marts (Snowflake, Star Schema)"]
+    E --> F["Data Serving (Power BI, Streamlit, Analytics)"]
+```
+
+### ⚙️ Padrões & Conceitos Aplicados no Dia a Dia
+- **Arquitetura & Armazenamento:** Lakehouse (*Databricks + Delta Lake*), Cloud Data Warehouse (*Snowflake*), *Medallion Architecture* (`Bronze / Silver / Gold`).
+- **Modelagem de Dados:** Modelagem Dimensional (*Star Schema*), Fatos & Dimensões, *Slowly Changing Dimensions (SCD Tipo 1/2)* e Data Marts orientados a domínio.
+- **Engenharia de Pipelines:** Processos *Batch* e Cargas Incrementais, `MERGE` (Upsert), Idempotência, Deduplicação, *Schema Enforcement* e validações de *Data Quality*.
+- **Performance & Otimização:** Tuning de SQL (CTEs, *Window Functions*, *Partition Pruning*), compactação de tabelas Delta e boas práticas de custo/performance em nuvem.
+
+---
+
+## 🛠️ Tech Stack
+
+| Camada | Tecnologias & Ferramentas |
+| :--- | :--- |
+| **Lakehouse & Big Data** | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Apache Spark](https://img.shields.io/badge/PySpark%20%2F%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD8?style=for-the-badge&logoColor=white) |
+| **Data Warehouse & Bancos** | ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL%20Anal%C3%ADtico-025E8C?style=for-the-badge&logoColor=white) |
+| **Linguagens & Core** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://custom-icon-badges.demolab.com/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) |
+| **Processamento & Automação** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logoColor=white) ![Excel / VBA](https://img.shields.io/badge/Excel%20%2F%20VBA-217346?style=for-the-badge&logoColor=white) |
+| **Cloud & Engenharia** | ![AWS](https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=for-the-badge&logo=aws&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
+| **Data Serving & BI** | ![Power BI](https://custom-icon-badges.demolab.com/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white) |
+
+---
+
+## 📊 Estatísticas & Contribuições
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=nicolaspsilva6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicolaspsilva6&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&langs_count=6" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nicolaspsilva6/nicolaspsilva6/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/nicolaspsilva6/nicolaspsilva6/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+---
+
+## 📫 Vamos conversar?
+
+<div align="center">
+
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/nicolaspinheirodasilva)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Nicolas.pinheiro7@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nicolaspsilva6)
+
+</div>
