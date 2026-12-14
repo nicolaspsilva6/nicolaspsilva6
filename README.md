@@ -8,15 +8,6 @@
     <strong>Engenheiro de Dados</strong> focado em arquiteturas <strong>Lakehouse (Databricks)</strong>, <strong>Cloud Data Warehouses</strong> e pipelines <strong>ETL/ELT</strong> escaláveis, governados e orientados a negócio.
   </p>
 
-  <p>
-    <a href="https://www.linkedin.com/in/nicolaspinheirodasilva" target="_blank">
-      <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:Nicolas.pinheiro7@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-  </p>
-
 </div>
 
 ---
@@ -106,13 +97,6 @@ flowchart LR
 ---
 
 ## 📊 Estatísticas & Contribuições
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=nicolaspsilva6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicolaspsilva6&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&langs_count=6" alt="Top Languages" />
-</div>
-
-<br/>
 
 <div align="center">
   <picture>
